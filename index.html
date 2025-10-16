@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crud Opetation System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark">
+    <h1 class="text-secondary">The Crud Opertation system</h1>
+    <div class="container d-flex flex-wrap flex-column justify-content-center align-items-center gap-4 p-2">
+    <!-- <br> -->
+    <div class="w-100 text-center">
+    <label for="title"  class=" text-white-50 fs-4 px-3 py-3 py-lg-0">Product Name:</label>
+    <input type="text" class="w-75" name="title" id="title" placeholder="Product Name" required>
+    </div>
+    <div class="w-100 px-3 price-container">
+    <input type="number" name="price" id="price" placeholder="Main Price" required>
+    <input type="number" name="taxes" id="taxes" placeholder="Taxes" required>
+    <input type="number" name="ads" id="ads" placeholder="Ads" required>
+    <div class="position-relative discount-div">
+    <input type="number" class="w-100 h-100" name="discount" id="discount" placeholder='Discount' required>
+    </div>
+    <button class="btn btn-info rounded-5 py-2 my-3 my-md-0" id="total-Btn" onclick="displayTotalPrice()">Calculat Total Price</button>
+    </div>
+    <div class="w-100 px-4 d-flex flex-wrap gap-2 gap-lg-5 justify-content-center"> 
+    <input type="number" class="w-40" name="count" id="count" placeholder="Count" required >
+    <input type="text" class="w-40" name="category" id="category" placeholder="Category" required>
+    </div>
+    <button class="btn btn-outline-success  rounded-5 w-75  py-2 " id="add-Btn" >Add the product</button>
+</div>
+
+<div id="table-container" class="container px-md-0 px-lg-5 my-5">
+
+    <div class="my-4 mx-auto d-flex flex-wrap justify-content-center align-items-center gap-3">
+        <input type="search" class="bg-secondary-subtle" name="products-search" id="products-search" placeholder="Search about product name 🔎">
+        <select class="px-3 py-1 bg-secondary-subtle rounded-2 " name="category-fillter" id="category-fillter" >
+            <option value="all-category" class="" selected>__select the Category__</option>
+        </select>
+        <!-- <div class="d-flex justify-content-center align-items-center bg-secondary-subtle px-2 py-1 rounded-3" >
+            <label for="price-range" class="text-secondary mx-2">Price Range:</label>
+            <input type="range" name="price-range" id="price-range" >
+        </div> -->
+    </div>
+
+<table class="table ">
+  <thead class="table-light text-center">
+    <tr class="">
+        <th id="index" scope="col">#</th>
+        <th class="bg-secondary-subtle" scope="col">Product Name</th>
+        <th  scope="col">Price</th>
+        <th class="bg-secondary-subtle" scope="col">Count</th>
+        <th  scope="col">Category</th>
+        <th class="bg-secondary-subtle" scope="col">Update</th>
+        <th  scope="col">Delete</th>
+    </tr>
+  </thead>
+  <tbody class="table-group-divider" id="table-body">
+    </tbody>
+</table>
+<button id='clear-all-products' class='btn btn-outline-danger w-75 mx-auto'>Delete all Products</button>
+</div>
+    <script type="module" src="./dist/Main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

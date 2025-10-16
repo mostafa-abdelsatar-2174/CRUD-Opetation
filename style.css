@@ -1,0 +1,119 @@
+*{
+    box-sizing: border-box;
+    /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+    /* font-family: Arial, Helvetica, sans-serif; */
+}
+body{
+    padding: 0;
+    margin: 0;
+    
+}
+.w-40{
+    width: 40%;
+}
+
+
+
+
+h1{
+    padding: 3vh 0;
+    text-align: center;
+    font-size: 50px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 1px;
+}
+
+input{ 
+    /* color: aqua; */
+    padding: 5px 15px ;
+    background-color: rgb(197, 197, 197);
+    border-radius: 20px;
+    border: 0;
+}
+
+.price-container{
+    display:grid ;
+    grid-template-columns: repeat(4,1fr) 13vw;
+    gap: 2vw;
+}
+
+@media (max-width:1199px) {
+    .price-container{
+        grid-template-columns: repeat(3,1fr);
+        justify-content: center;
+    }
+    #total-Btn{
+        grid-column: 2/4;
+    }
+}
+@media (max-width:767px) {
+    .price-container{
+        grid-template-columns: repeat(2,1fr);
+        justify-content: center;
+    }
+    #total-Btn{
+        grid-column: 1/3;
+    }
+    .w-40{
+        width: 75%;
+    }
+}
+@media (max-width:499px) {
+    .price-container{
+        grid-template-columns: 1fr;
+        input{
+            grid-column: 1/2;
+        }
+    }
+    #total-Btn{
+        margin: 5px 0;
+        grid-column: 1/2;
+    }
+}
+
+/* #discount::after{
+    content: "Your percentage without %";
+    width: 75%;
+    text-align: center;
+    color: cyan;
+    position: absolute;
+    left: 0;
+    bottom: -15px;
+
+    z-index: 5;
+    } */
+#discount::placeholder::after{
+    content: "Your percentage without %";
+    font-size: 12px;
+}
+
+.discount-div::after{
+    content: "Your percentage without %";
+    color: antiquewhite;
+    font-size: 12px;
+    position: absolute;
+    left: 15px;
+    top: 100%;
+}
+
+button{
+    border: 0;
+    border-radius: 30px ;
+}
+
+#index{
+    width: 5%;
+}
+
+#clear-all-products{
+    display: none;
+}
+
+#products-search{
+    width: 15rem;
+    /* width: 27%; */
+}
+#products-search::placeholder{
+    font-size: 14px;
+    /* width: 35%; */
+}
